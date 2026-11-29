@@ -398,7 +398,7 @@ The project also serves as an exploration of full-stack development, API integra
 **Your Name**
 
 - GitHub: [Aditi-svg7](https://github.com/Aditi-svg7)
-- LinkedIn: [Aditi Singh](www.linkedin.com/in/aditi-singh-a7b24a342)
+- LinkedIn: [Aditi Singh](https://www.linkedin.com/in/aditi-singh-a7b24a342/)
 
 ---
 
